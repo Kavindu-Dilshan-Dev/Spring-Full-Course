@@ -86,6 +86,7 @@ public class CartService {
     }
 
     public void clearCart(UUID cartId){
+
         var cart = cartRepository.getCartWithItems(cartId).orElse(null);
         if (cart == null){
             throw new CartNotFoundException();
